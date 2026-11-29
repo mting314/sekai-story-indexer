@@ -9358,5 +9358,45 @@
     "bundle": "event_memories_lon_2026",
     "scenario_id": "event_227_20",
     "region": "jp"
+  },
+  "0228-spark-the-pulse/01_shousou": {
+    "bundle": "event_pulse_2026",
+    "scenario_id": "event_228_01",
+    "region": "jp"
+  },
+  "0228-spark-the-pulse/02_motarasareta-shirase": {
+    "bundle": "event_pulse_2026",
+    "scenario_id": "event_228_02",
+    "region": "jp"
+  },
+  "0228-spark-the-pulse/03_sorezoreno-ima": {
+    "bundle": "event_pulse_2026",
+    "scenario_id": "event_228_03",
+    "region": "jp"
+  },
+  "0228-spark-the-pulse/04_omowa-nu-teian": {
+    "bundle": "event_pulse_2026",
+    "scenario_id": "event_228_04",
+    "region": "jp"
+  },
+  "0228-spark-the-pulse/05_natsukashii-atsusa": {
+    "bundle": "event_pulse_2026",
+    "scenario_id": "event_228_05",
+    "region": "jp"
+  },
+  "0228-spark-the-pulse/06_tsutae-taikotoha": {
+    "bundle": "event_pulse_2026",
+    "scenario_id": "event_228_06",
+    "region": "jp"
+  },
+  "0228-spark-the-pulse/07_butsukeru-omoi": {
+    "bundle": "event_pulse_2026",
+    "scenario_id": "event_228_07",
+    "region": "jp"
+  },
+  "0228-spark-the-pulse/08_kono-hi-de-sekai-wo": {
+    "bundle": "event_pulse_2026",
+    "scenario_id": "event_228_08",
+    "region": "jp"
   }
 }
