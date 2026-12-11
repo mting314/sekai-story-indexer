@@ -226,5 +226,6 @@ chronological_order: &id001
   - 0226-wandaaranzu-x-shoutaimu-memories
   - 0227-leo-need-memories
   - 0228-spark-the-pulse
+  - 0229-grotesque-in-the-mirror
 summary_order: *id001
 part_order_overrides: []

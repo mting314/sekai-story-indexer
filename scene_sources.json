@@ -9398,5 +9398,45 @@
     "bundle": "event_pulse_2026",
     "scenario_id": "event_228_08",
     "region": "jp"
+  },
+  "0229-grotesque-in-the-mirror/01_arata-na-butai-he": {
+    "bundle": "event_grotesque_2026",
+    "scenario_id": "event_229_01",
+    "region": "jp"
+  },
+  "0229-grotesque-in-the-mirror/02_kano-sasoi": {
+    "bundle": "event_grotesque_2026",
+    "scenario_id": "event_229_02",
+    "region": "jp"
+  },
+  "0229-grotesque-in-the-mirror/03_iyou": {
+    "bundle": "event_grotesque_2026",
+    "scenario_id": "event_229_03",
+    "region": "jp"
+  },
+  "0229-grotesque-in-the-mirror/04_kezuru-mono-tooru": {
+    "bundle": "event_grotesque_2026",
+    "scenario_id": "event_229_04",
+    "region": "jp"
+  },
+  "0229-grotesque-in-the-mirror/05_hashi-wo-sake-te": {
+    "bundle": "event_grotesque_2026",
+    "scenario_id": "event_229_05",
+    "region": "jp"
+  },
+  "0229-grotesque-in-the-mirror/06_boku-no-honshitsu": {
+    "bundle": "event_grotesque_2026",
+    "scenario_id": "event_229_06",
+    "region": "jp"
+  },
+  "0229-grotesque-in-the-mirror/07_susumu-tameniha": {
+    "bundle": "event_grotesque_2026",
+    "scenario_id": "event_229_07",
+    "region": "jp"
+  },
+  "0229-grotesque-in-the-mirror/08_semegiau-omoi": {
+    "bundle": "event_grotesque_2026",
+    "scenario_id": "event_229_08",
+    "region": "jp"
   }
 }
