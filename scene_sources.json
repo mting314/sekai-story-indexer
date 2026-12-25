@@ -9538,5 +9538,105 @@
     "bundle": "event_memories_nig_2026",
     "scenario_id": "event_230_20",
     "region": "jp"
+  },
+  "0231-baacharushingaa-memories/01_baacharushingaa-memories-1": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_01",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/02_baacharushingaa-memories-2": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_02",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/03_baacharushingaa-memories-3": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_03",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/04_baacharushingaa-memories-4": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_04",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/05_baacharushingaa-memories-5": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_05",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/06_baacharushingaa-memories-6": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_06",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/07_baacharushingaa-memories-7": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_07",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/08_baacharushingaa-memories-8": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_08",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/09_baacharushingaa-memories-9": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_09",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/10_baacharushingaa-memories-10": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_10",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/11_baacharushingaa-memories-11": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_11",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/12_baacharushingaa-memories-12": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_12",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/13_baacharushingaa-memories-13": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_13",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/14_baacharushingaa-memories-14": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_14",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/15_baacharushingaa-memories-15": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_15",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/16_baacharushingaa-memories-16": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_16",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/17_baacharushingaa-memories-17": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_17",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/18_baacharushingaa-memories-18": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_18",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/19_baacharushingaa-memories-19": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_19",
+    "region": "jp"
+  },
+  "0231-baacharushingaa-memories/20_baacharushingaa-memories-20": {
+    "bundle": "event_memories_vs_2026",
+    "scenario_id": "event_231_20",
+    "region": "jp"
   }
 }
