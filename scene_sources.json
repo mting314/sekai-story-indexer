@@ -9638,5 +9638,45 @@
     "bundle": "event_memories_vs_2026",
     "scenario_id": "event_231_20",
     "region": "jp"
+  },
+  "0232-shinshun-sumairu-daisakusen/01_o-shougatsu-no-yotei-ha": {
+    "bundle": "event_operationsmile_2026",
+    "scenario_id": "event_232_01",
+    "region": "jp"
+  },
+  "0232-shinshun-sumairu-daisakusen/02_kyoudaiheno-kimochi-ha": {
+    "bundle": "event_operationsmile_2026",
+    "scenario_id": "event_232_02",
+    "region": "jp"
+  },
+  "0232-shinshun-sumairu-daisakusen/03_omoi-gakenai-kyouryokusha": {
+    "bundle": "event_operationsmile_2026",
+    "scenario_id": "event_232_03",
+    "region": "jp"
+  },
+  "0232-shinshun-sumairu-daisakusen/04_ano-nichi-noatashi-tooru": {
+    "bundle": "event_operationsmile_2026",
+    "scenario_id": "event_232_04",
+    "region": "jp"
+  },
+  "0232-shinshun-sumairu-daisakusen/05_sumairu-daisakusen": {
+    "bundle": "event_operationsmile_2026",
+    "scenario_id": "event_232_05",
+    "region": "jp"
+  },
+  "0232-shinshun-sumairu-daisakusen/06_supesharu-na-paateii-wo": {
+    "bundle": "event_operationsmile_2026",
+    "scenario_id": "event_232_06",
+    "region": "jp"
+  },
+  "0232-shinshun-sumairu-daisakusen/07_sorezoreno-sapuraizu": {
+    "bundle": "event_operationsmile_2026",
+    "scenario_id": "event_232_07",
+    "region": "jp"
+  },
+  "0232-shinshun-sumairu-daisakusen/08_egao-no-makuake": {
+    "bundle": "event_operationsmile_2026",
+    "scenario_id": "event_232_08",
+    "region": "jp"
   }
 }

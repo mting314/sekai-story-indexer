@@ -6701,5 +6701,30 @@
     "nickname": null,
     "focus_index": null,
     "indexed": false
+  },
+  {
+    "event_id": 232,
+    "name": "新春！すまいる大作戦☆",
+    "unit": "mixed",
+    "event_type": "cheerful_carnival",
+    "content_type": "event",
+    "arc_slug": "0232-shinshun-sumairu-daisakusen",
+    "started_at": 1798696800000,
+    "ended_at": 1799495999000,
+    "outline": "久しぶりに、きょうだい４人でお正月を過ごすことになったえむ。忙しい兄達が楽しい時間を過ごせるようにサプライズを計画する中、雫も志歩のために何かしたいと思っていることを知り……？",
+    "is_key_story": false,
+    "plot_weight": "filler",
+    "focus_character_id": 0,
+    "focus_character": "",
+    "has_story": true,
+    "episodes": 8,
+    "logo_url": "https://storage.sekai.best/sekai-jp-assets/event/event_operationsmile_2026/logo/logo.webp",
+    "banner_url": "https://storage.sekai.best/sekai-jp-assets/home/banner/event_operationsmile_2026/event_operationsmile_2026.webp",
+    "story_banner_url": "https://storage.sekai.best/sekai-jp-assets/event_story/event_operationsmile_2026/screen_image/banner_event_story.webp",
+    "jacket_url": "",
+    "is_focus_event": false,
+    "nickname": null,
+    "focus_index": null,
+    "indexed": false
   }
 ]
