@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "master_songs": 743,
-    "mapped": 733,
+    "master_songs": 760,
+    "mapped": 747,
     "missing": [
       241,
       290,
@@ -12,7 +12,10 @@
       707,
       708,
       709,
-      826
+      768,
+      806,
+      821,
+      822
     ],
     "wiki_only": 0
   },
@@ -2925,7 +2928,7 @@
     "630": {
       "pageid": 93075,
       "title": "Koufukukei",
-      "english": "Love and Punishment"
+      "english": "The Punishment of Happiness"
     },
     "631": {
       "pageid": 108882,
@@ -3405,7 +3408,7 @@
     "739": {
       "pageid": 103336,
       "title": "Sekai no Arukikata",
-      "english": "Through the World"
+      "english": "Our Way of Walking the World"
     },
     "740": {
       "pageid": 103910,
@@ -3542,6 +3545,16 @@
       "title": "Demon Lord",
       "english": "Demon Lord"
     },
+    "769": {
+      "pageid": 118881,
+      "title": "PERFECT GREEN。",
+      "english": "PERFECT GREEN。"
+    },
+    "771": {
+      "pageid": 120052,
+      "title": "Clover♧Club -C♧C-",
+      "english": "Clover♧Club -C♧C-"
+    },
     "773": {
       "pageid": 115482,
       "title": "Darling",
@@ -3561,6 +3574,16 @@
       "pageid": 115193,
       "title": "Suitei Love Song",
       "english": "You Love Me"
+    },
+    "777": {
+      "pageid": 117926,
+      "title": "Regulus (REMIX)",
+      "english": "Regulus (REMIX)"
+    },
+    "778": {
+      "pageid": 119705,
+      "title": "KILLER (REMIX)",
+      "english": "KILLER (REMIX)"
     },
     "782": {
       "pageid": 116861,
@@ -3617,6 +3640,16 @@
       "title": "Ichiokunen Koi Shiteru",
       "english": "In Love For A Hundred Million Years"
     },
+    "796": {
+      "pageid": 117915,
+      "title": "Jigsaw Puzzle",
+      "english": "Jigsaw Puzzle"
+    },
+    "797": {
+      "pageid": 118507,
+      "title": "Laplace's Chocolat",
+      "english": "Laplace's Chocolat"
+    },
     "802": {
       "pageid": 112221,
       "title": "Kimi ni Okuru Mirai",
@@ -3667,6 +3700,11 @@
       "title": "Kowarechatta!!",
       "english": "It's Broken!!"
     },
+    "823": {
+      "pageid": 119974,
+      "title": "Mental Chainsaw",
+      "english": "Mental Chainsaw"
+    },
     "824": {
       "pageid": 115806,
       "title": "Palette",
@@ -3677,10 +3715,45 @@
       "title": "Discotheque Blue",
       "english": "Discotheque Blue"
     },
+    "826": {
+      "pageid": 117302,
+      "title": "Slowlight",
+      "english": "Slowlight"
+    },
+    "827": {
+      "pageid": 119992,
+      "title": "Marude Nijuu Furiko no Sekai!",
+      "english": "The world is like a double pendulum!"
+    },
     "828": {
       "pageid": 116401,
       "title": "Predator",
       "english": "Predator"
+    },
+    "830": {
+      "pageid": 118059,
+      "title": "Saikai",
+      "english": "Reunion"
+    },
+    "832": {
+      "pageid": 120270,
+      "title": "Aira (song)",
+      "english": "Aira"
+    },
+    "837": {
+      "pageid": 119101,
+      "title": "Mutation",
+      "english": "Mutation"
+    },
+    "841": {
+      "pageid": 118962,
+      "title": "Dancer In The Bunny",
+      "english": "Dancer In The Bunny"
+    },
+    "856": {
+      "pageid": 119924,
+      "title": "BOSS",
+      "english": ""
     }
   }
 }
